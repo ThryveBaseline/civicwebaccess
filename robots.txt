@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /thanks/
+Disallow: /optout-done/
+
+Sitemap: https://civicwebaccess.com/sitemap.xml

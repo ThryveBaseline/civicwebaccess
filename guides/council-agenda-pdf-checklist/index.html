@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>15-Minute Council Agenda & PDF Accessibility Checklist | Civic Web Access</title>
+  <meta name="description" content="Six fast checks a city clerk can run on council agendas and posted PDFs before the April 26, 2027 and April 26, 2028 ADA Title II compliance dates.">
+  <link rel="canonical" href="https://civicwebaccess.com/guides/council-agenda-pdf-checklist/">
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand-lockup" href="/">
+        <span class="brand-name">Civic Web Access</span>
+        <span class="brand-sub">Thryve Systems LLC &middot; Richmond, Virginia</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/#services">Services</a>
+        <a href="/sample/">Sample report</a>
+        <a href="/report/">National report</a>
+        <a href="/guides/" aria-current="page">Guides</a>
+        <a href="/procurement/">Procurement</a>
+        <a class="nav-cta" href="/#request">Request a review</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero">
+      <div class="wrap">
+        <p class="breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/guides/">Guides</a> &rsaquo; Council agenda &amp; PDF checklist</p>
+        <h1>The 15-minute council-agenda and PDF checklist for the April 26, 2027 deadline</h1>
+        <p class="lede">Six fast checks a city clerk can run on council agendas and posted PDFs before the April 26, 2027 and April 26, 2028 ADA Title II compliance dates.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap prose">
+        <p>Under the DOJ&rsquo;s April 20, 2026 interim final rule (91 FR 20902, amending 28 CFR 35.200), cities and counties with <strong>50,000 or more people</strong> have until <strong>April 26, 2027</strong> to meet WCAG 2.1 Level AA. Governments <strong>under 50,000 people and special districts</strong> have until <strong>April 26, 2028</strong>.</p>
+        <p>For most clerk&rsquo;s offices, the biggest risk is not the home page. It is the weekly pile of council agendas, meeting minutes, staff reports, and public notices uploaded as PDFs. In our <a href="/report/">national scan</a> of 3,283 posted municipal PDFs across 1,434 local governments, <strong>47.5%</strong> had no accessibility tags at all, and <strong>21.5%</strong> were image-only scans with no readable text.</p>
+        <p>Pull up your most recent council agenda packet right now. You can run these six checks in 15 minutes with no special software.</p>
+
+        <h2>1. The highlight test (2 minutes)</h2>
+        <p>Open the PDF and press <code>Ctrl+A</code> (or <code>Cmd+A</code> on a Mac), then copy and paste into a blank email or Notepad window.</p>
+        <ul>
+          <li><strong>Pass:</strong> Real, readable text pastes in cleanly.</li>
+          <li><strong>Fail:</strong> Nothing copies, or you get gibberish. That means the file is an image-only scan from an office copier. A blind resident using a screen reader gets silence.</li>
+        </ul>
+
+        <h2>2. The tags and title check (2 minutes)</h2>
+        <p>Open the PDF in Adobe Acrobat Reader and press <code>Ctrl+D</code> (<code>Cmd+D</code> on Mac) to open <strong>Document Properties</strong>.</p>
+        <ul>
+          <li>Look at the bottom left under <strong>Tagged PDF</strong>: it should say <strong>Yes</strong>. If it says <strong>No</strong>, screen readers cannot jump between headings or read tables cleanly.</li>
+          <li>Look at the <strong>Title</strong> field on the Description tab: it should say something clear like <code>City Council Agenda - April 14, 2027</code>, not <code>Microsoft Word - Agenda_FINAL_v3.docx</code>.</li>
+        </ul>
+
+        <h2>3. Check how the file was created (3 minutes)</h2>
+        <p>Ask whoever builds the agenda packet how they turn it into a PDF:</p>
+        <ul>
+          <li><strong>Good:</strong> Built in Microsoft Word or Google Docs using real built-in heading styles (<code>Heading 1</code>, <code>Heading 2</code>) and saved via <strong>Save As &gt; PDF</strong> (with &ldquo;Document structure tags for accessibility&rdquo; checked).</li>
+          <li><strong>Bad:</strong> Printed to a physical sheet, signed, and scanned back into a PDF, or exported via &ldquo;Print to PDF&rdquo; (which strips out accessibility tags).</li>
+        </ul>
+        <p>If a signature page must be scanned, keep the body of the agenda as a real text PDF and add readable text or OCR plus tags to any scanned exhibit before combining the packet.</p>
+
+        <h2>4. Scan for images, maps, and complex tables (3 minutes)</h2>
+        <p>Flip through the packet for zoning maps, org charts, budget tables, and department seals.</p>
+        <ul>
+          <li>Every meaningful image or chart needs short alternative text describing what it shows (or the same facts stated right in the body text).</li>
+          <li>Avoid pasted screenshots of spreadsheets. A screenshot of a budget table cannot be read by a screen reader; keep the table as real text with a clear header row.</li>
+        </ul>
+
+        <h2>5. Check the link text on your meetings page (2 minutes)</h2>
+        <p>Look at the web page where residents download the agenda.</p>
+        <ul>
+          <li><strong>Good:</strong> <code>April 14, 2027 Regular Council Agenda (PDF)</code></li>
+          <li><strong>Bad:</strong> <code>Click here</code>, <code>Download</code>, or three identical <code>Agenda</code> links stacked in a row. Screen-reader users often pull up a list of links on a page; &ldquo;Click here&rdquo; tells them nothing.</li>
+        </ul>
+
+        <h2>6. Separate active documents from old archives (3 minutes)</h2>
+        <p>Do not panic about 20 years of old minutes sitting in a back folder. Start by fixing the template for <strong>new</strong> agendas and the <strong>active</strong> forms residents use every week (business licenses, permit applications, utility start/stop forms). The DOJ rule includes a specific exception for archived web content (28 CFR 35.201) if strict criteria are met; ask your city or county attorney how that exception applies to your older archives before spending budget remediating legacy files.</p>
+
+        <div class="note-box">
+          <h2>Need help clearing a backlog?</h2>
+          <p>If you already have a stack of untagged or scanned agendas, ordinances, or public forms that need to be cleaned up, we offer flat per-page <strong>PDF &amp; Agenda Remediation ($3&ndash;$5 per page, $250 minimum)</strong> alongside our <strong>$295 / $495 Human-Reviewed Readiness Snapshot</strong>.</p>
+          <p><a href="/#request">Request a quote or Readiness Snapshot</a> &middot; <a href="/procurement/">See Procurement &amp; PO details</a></p>
+          <p class="fine">Note: Thryve Systems LLC (d/b/a Civic Web Access) is an independent company in Richmond, Virginia, not a government agency or law firm. Nothing in this checklist is legal advice.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <p><strong>Thryve Systems LLC</strong>, d/b/a Civic Web Access<br>
+          A Virginia limited liability company<br>
+          8401 Mayland Dr Ste A, Richmond, VA 23294<br>
+          <a href="mailto:team@civicwebaccess.com">team@civicwebaccess.com</a></p>
+        </div>
+        <div>
+          <p>We are an independent company in Richmond, Virginia. We are not part of the U.S. Department of Justice or any government agency. We are not a law firm, and nothing on this site or in our reports is legal advice. No report from us is a formal audit or a certification that a website meets the ADA Title II rule.</p>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="/privacy/">Privacy</a>
+        <a href="/procurement/">Procurement &amp; PO</a>
+        <a href="/sample/">Sample report</a>
+        <a href="/report/">National report</a>
+        <a href="/guides/">Municipal guides</a>
+        <a href="/optout/">Stop emails from us</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

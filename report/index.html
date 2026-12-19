@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>National Municipal ADA Title II Website Readiness Report | Civic Web Access</title>
+  <meta name="description" content="Aggregate WCAG 2.1 AA automated scan findings across 3,644 completed U.S. city, town, and county .gov websites from our 6,462-domain national municipal dataset.">
+  <link rel="canonical" href="https://civicwebaccess.com/report/">
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand-lockup" href="/">
+        <span class="brand-name">Civic Web Access</span>
+        <span class="brand-sub">Thryve Systems LLC &middot; Richmond, Virginia</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/#services">Services</a>
+        <a href="/sample/">Sample report</a>
+        <a href="/report/" aria-current="page">National report</a>
+        <a href="/guides/">Guides</a>
+        <a href="/procurement/">Procurement</a>
+        <a class="nav-cta" href="/#request">Request a review</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero">
+      <div class="wrap">
+        <p class="eyebrow">2026&ndash;2027 National Municipal Benchmark</p>
+        <h1>National Municipal ADA Title II Readiness Report</h1>
+        <p class="lede">What automated WCAG 2.1 Level AA testing shows across U.S. city, town, and county <code>.gov</code> websites ahead of the April 26, 2027 and April 26, 2028 federal compliance dates.</p>
+        <p class="hero-meta">Prepared by Civic Web Access (Thryve Systems LLC, Richmond, VA) &middot; Dataset snapshot: <strong>N = 3,644 completed municipal scans</strong> (12,154 public pages) out of 6,462 U.S. <code>.gov</code> targets as of December 18, 2026. Aggregate statistics only; no individual government is named.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="grid-4" style="margin-bottom: 2rem;">
+          <div class="stat-card">
+            <div class="stat-num">85.5%</div>
+            <div class="stat-label">Had &ge;1 automated WCAG 2.1 AA violation (3,117 of 3,644)</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">85.3%</div>
+            <div class="stat-label">Had &ge;1 serious or critical violation (3,110 of 3,644)</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">47.5%</div>
+            <div class="stat-label">Of inspected posted PDFs were completely untagged (1,558 of 3,283)</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">92.3%</div>
+            <div class="stat-label">Of overlay-widget sites still had serious/critical errors (810 of 878)</div>
+          </div>
+        </div>
+
+        <div class="prose">
+          <h2>Executive Summary</h2>
+          <p>Under the U.S. Department of Justice&rsquo;s ADA Title II web accessibility rule (<a href="https://www.ecfr.gov/current/title-28/chapter-I/part-35/subpart-H/section-35.200">28 CFR 35.200</a>, as extended by the April 20, 2026 interim final rule at <a href="https://www.federalregister.gov/documents/2026/04/20/2026-07663/extension-of-compliance-dates-for-nondiscrimination-on-the-basis-of-disability-accessibility-of-web">91 FR 20902</a>), state and local governments must make their public web content and mobile apps meet <strong>WCAG 2.1 Level AA</strong>. Governments serving 50,000 or more people face an <strong>April 26, 2027</strong> compliance date. Governments under 50,000 people and special districts face <strong>April 26, 2028</strong>.</p>
+          <p>To measure where local governments stand today, we compiled a national dataset of <strong>6,462 U.S. municipal <code>.gov</code> domains</strong> across all <strong>50 states</strong> (5,475 municipalities and 987 counties; 955 in the 50,000+ population tier and 5,507 in the under-50,000 tier). Across the <strong>3,644 websites</strong> that completed full automated browser scans as of December 18, 2026 covering <strong>12,154 public pages</strong>, the gap between current municipal sites and WCAG 2.1 AA is wide:</p>
+          <ul>
+            <li><strong>85.5%</strong> (3,117 of 3,644) had at least one automated WCAG 2.1 AA violation flagged by axe-core.</li>
+            <li><strong>85.3%</strong> (3,110 of 3,644) had at least one <strong>serious or critical</strong> automated violation, and <strong>33.0%</strong> (1,203 of 3,644) had at least one <strong>critical</strong> violation.</li>
+            <li><strong>Only 14.5%</strong> (527 of 3,644) cleared automated checks with zero flagged violations.</li>
+            <li><strong>Posted PDFs are a major weak spot:</strong> Among <strong>3,283 posted PDFs</strong> inspected across <strong>1,434 municipalities</strong>, <strong>47.5%</strong> (1,558) had no accessibility tags at all, and <strong>21.5%</strong> (706) were image-only scans with no selectable text.</li>
+            <li><strong>Overlay widgets did not prevent automated failures:</strong> <strong>24.1%</strong> (878 sites) ran a third-party accessibility overlay widget, yet <strong>92.3%</strong> (810 of 878) of those sites still had serious or critical automated violations.</li>
+          </ul>
+          <p>Large cities are not far ahead of small towns. In the 50,000+ population tier facing the April 26, 2027 date, <strong>83.4%</strong> had serious or critical violations, compared with <strong>85.6%</strong> in the under-50,000 tier.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="wrap prose">
+        <h2>Methodology and Honest Limits</h2>
+        <p>We want clerks, IT directors, and web vendors to know exactly what these numbers measure and what they leave out.</p>
+        <ol>
+          <li><strong>Target list:</strong> 6,462 U.S. city, town, and county <code>.gov</code> domains across all 50 states, grouped by Census population tier (50,000+ vs. under 50,000).</li>
+          <li><strong>Completed scans:</strong> As of December 18, 2026 (6,192 domains attempted, 270 remaining in the active queue), <strong>3,644 domains</strong> completed full automated scans totaling <strong>12,154 public pages</strong> (up to four pages per site: home page plus key public pages such as meetings/agendas, contact, and services). The <strong>2,548 unscannable domains</strong> could not be scanned automatically because of <code>robots.txt</code> restrictions, web application firewalls (HTTP 403), SSL or connection errors, timeouts, or browser interruptions. We follow <code>robots.txt</code> and do not bypass blocks.</li>
+          <li><strong>Tools used:</strong> Each loaded page was tested in a standard Chrome browser using open-source <strong>axe-core</strong> (WCAG 2.1 Level A and AA rules) and <strong>Google Lighthouse</strong> (accessibility score). Where PDF links appeared on sampled pages, up to three downloadable PDFs per site were checked for structural accessibility tags and selectable text.</li>
+          <li><strong>What automated testing misses:</strong> Automated scanners find only part of the accessibility barriers on a website. They cannot tell whether a resident can tab through a dropdown menu without getting trapped, whether a utility-payment form announces error messages to a screen reader, whether a council meeting video has accurate captions, or whether a tagged PDF reads in a logical order. <strong>That means our violation rate is a floor, not a ceiling.</strong> A site with zero automated errors can still block residents with disabilities.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <h2>Key Findings</h2>
+
+        <h3>1. Most municipal websites fail basic automated WCAG 2.1 AA checks</h3>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="Automated WCAG 2.1 AA failure rates by municipal population tier">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Population Tier</th>
+                <th scope="col">Compliance Date</th>
+                <th scope="col" class="num">Scanned Sites</th>
+                <th scope="col" class="num">&ge;1 Automated Violation</th>
+                <th scope="col" class="num">&ge;1 Serious or Critical</th>
+                <th scope="col" class="num">Median Lighthouse</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>50,000+ population</td>
+                <td>April 26, 2027</td>
+                <td class="num">403</td>
+                <td class="num">337 (83.6%)</td>
+                <td class="num">336 (83.4%)</td>
+                <td class="num">94</td>
+              </tr>
+              <tr>
+                <td>Under 50,000 population</td>
+                <td>April 26, 2028</td>
+                <td class="num">3,241</td>
+                <td class="num">2,780 (85.8%)</td>
+                <td class="num">2,774 (85.6%)</td>
+                <td class="num">92</td>
+              </tr>
+              <tr>
+                <td><strong>All scanned sites</strong></td>
+                <td>&mdash;</td>
+                <td class="num"><strong>3,644</strong></td>
+                <td class="num"><strong>3,117 (85.5%)</strong></td>
+                <td class="num"><strong>3,110 (85.3%)</strong></td>
+                <td class="num"><strong>92</strong></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="prose">One trap we see often: a high Google Lighthouse accessibility score does not mean a site is free of WCAG errors. Across the <strong>3,231 sites</strong> with Lighthouse scores, the median score was <strong>92</strong> (mean 90.9), yet more than four out of five sites still had serious or critical axe-core failures. Meanwhile, <strong>37.9%</strong> (1,226 sites) scored below 90, and <strong>8.0%</strong> (260 sites) scored below 80.</p>
+
+        <h3 style="margin-top: 2rem;">2. Six recurring template defects account for most web page failures</h3>
+        <p class="prose">Most municipal websites are not failing because of custom web apps. They are failing on six routine template and content issues:</p>
+
+        <figure class="chart-figure">
+          <svg class="chart-svg" viewBox="0 0 680 250" role="img" aria-labelledby="chart1-title chart1-desc">
+            <title id="chart1-title">Top six automated WCAG 2.1 AA failures across 3,644 scanned municipal websites</title>
+            <desc id="chart1-desc">Horizontal bar chart showing percentage of 3,644 scanned U.S. municipal websites failing each axe-core rule: color-contrast 49.7%, link-name 34.9%, label-content-name-mismatch 26.6%, frame-title 19.5%, aria-hidden-focus 17.7%, and image-alt 11.1%.</desc>
+            <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Arial, sans-serif" font-size="13" fill="#1a202c">
+              <text x="10" y="28" font-weight="600">color-contrast</text>
+              <rect x="215" y="13" width="380" height="20" fill="#f1efe9" stroke="#d6d3cb"/>
+              <rect x="215" y="13" width="189" height="20" fill="#14213d"/>
+              <text x="605" y="28" font-weight="700" fill="#14213d">49.7%</text>
+
+              <text x="10" y="66" font-weight="600">link-name</text>
+              <rect x="215" y="51" width="380" height="20" fill="#f1efe9" stroke="#d6d3cb"/>
+              <rect x="215" y="51" width="133" height="20" fill="#14213d"/>
+              <text x="605" y="66" font-weight="700" fill="#14213d">34.9%</text>
+
+              <text x="10" y="104" font-weight="600">label-content-name-mismatch</text>
+              <rect x="215" y="89" width="380" height="20" fill="#f1efe9" stroke="#d6d3cb"/>
+              <rect x="215" y="89" width="101" height="20" fill="#1b2a4a"/>
+              <text x="605" y="104" font-weight="700" fill="#14213d">26.6%</text>
+
+              <text x="10" y="142" font-weight="600">frame-title</text>
+              <rect x="215" y="127" width="380" height="20" fill="#f1efe9" stroke="#d6d3cb"/>
+              <rect x="215" y="127" width="74" height="20" fill="#1b2a4a"/>
+              <text x="605" y="142" font-weight="700" fill="#14213d">19.5%</text>
+
+              <text x="10" y="180" font-weight="600">aria-hidden-focus</text>
+              <rect x="215" y="165" width="380" height="20" fill="#f1efe9" stroke="#d6d3cb"/>
+              <rect x="215" y="165" width="67" height="20" fill="#263a63"/>
+              <text x="605" y="180" font-weight="700" fill="#14213d">17.7%</text>
+
+              <text x="10" y="218" font-weight="600">image-alt</text>
+              <rect x="215" y="203" width="380" height="20" fill="#f1efe9" stroke="#d6d3cb"/>
+              <rect x="215" y="203" width="42" height="20" fill="#263a63"/>
+              <text x="605" y="218" font-weight="700" fill="#14213d">11.1%</text>
+            </g>
+          </svg>
+          <figcaption>Figure 1: Share of scanned U.S. municipal <code>.gov</code> sites (N = 3,644 as of Dec 18, 2026) failing each of the six most frequent automated axe-core WCAG 2.1 AA rules.</figcaption>
+        </figure>
+
+        <div class="table-wrap" tabindex="0" role="region" aria-label="Six most frequent automated WCAG 2.1 AA rule failures">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Automated Rule (axe-core)</th>
+                <th scope="col">Plain-English Meaning</th>
+                <th scope="col" class="num">Sites Affected</th>
+                <th scope="col" class="num">Total Elements Flagged</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>color-contrast</code></td>
+                <td>Text is too light against its background (below 4.5:1 ratio)</td>
+                <td class="num">1,810 (49.7%)</td>
+                <td class="num">46,425</td>
+              </tr>
+              <tr>
+                <td><code>link-name</code></td>
+                <td>Icon-only or empty links with no readable text for screen readers</td>
+                <td class="num">1,273 (34.9%)</td>
+                <td class="num">10,771</td>
+              </tr>
+              <tr>
+                <td><code>label-content-name-mismatch</code></td>
+                <td>Visible button or link text does not match its accessible name</td>
+                <td class="num">969 (26.6%)</td>
+                <td class="num">6,341</td>
+              </tr>
+              <tr>
+                <td><code>frame-title</code></td>
+                <td>Embedded iframes (maps, calendars, video players) lack a title</td>
+                <td class="num">711 (19.5%)</td>
+                <td class="num">1,361</td>
+              </tr>
+              <tr>
+                <td><code>aria-hidden-focus</code></td>
+                <td>Keyboard-focusable controls placed inside hidden containers</td>
+                <td class="num">646 (17.7%)</td>
+                <td class="num">3,858</td>
+              </tr>
+              <tr>
+                <td><code>image-alt</code></td>
+                <td>Informational images missing alternative text</td>
+                <td class="num">406 (11.1%)</td>
+                <td class="num">2,798</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="prose">Because these defects usually live in shared headers, footers, and CMS templates (we saw them across WordPress, CivicPlus, Revize, Granicus, Wix, Drupal, and custom sites alike), fixing a handful of template components often clears dozens of errors site-wide.</p>
+
+        <h3 style="margin-top: 2rem;">3. Posted PDFs are the quiet compliance risk</h3>
+        <div class="prose">
+          <p><strong>47.5%</strong> (1,730 of 3,644 sites) linked directly to PDFs on the sampled pages. Across the <strong>1,434 municipalities</strong> where we downloaded and inspected PDFs (<strong>3,283 PDFs</strong> total):</p>
+          <ul>
+            <li><strong>47.5%</strong> (1,558 of 3,283) were completely <strong>untagged</strong> (no heading structure, table markup, or reading order for assistive technology).</li>
+            <li><strong>21.5%</strong> (706 of 3,283) were <strong>image-only scans</strong>, meaning flat pictures of paper documents with no selectable text at all.</li>
+            <li>At the municipality level, <strong>64.2%</strong> (921 of 1,434) had at least one untagged PDF, and <strong>32.8%</strong> (470 of 1,434) had at least one image-only scanned PDF.</li>
+          </ul>
+          <p>Council agendas, meeting minutes, zoning packets, and paper forms scanned on an office copier are the fastest way for an otherwise clean municipal website to fall short of WCAG 2.1 AA.</p>
+        </div>
+
+        <h3 style="margin-top: 2rem;">4. Sites with accessibility overlay widgets still failed at high rates</h3>
+        <div class="prose">
+          <p>We checked every scanned site for third-party accessibility overlay widgets. <strong>878 of 3,644 sites (24.1%)</strong> had an overlay installed (mostly UserWay and AudioEye, plus smaller counts of EqualWeb, BrowseAloud, Recite Me, MaxAccess, and accessiBe).</p>
+          <ul>
+            <li>Among sites <strong>with</strong> an overlay widget: <strong>92.3%</strong> (810 of 878) still had at least one serious or critical automated WCAG 2.1 AA violation.</li>
+            <li>Among sites <strong>without</strong> an overlay widget: <strong>83.2%</strong> (2,300 of 2,766) had at least one serious or critical violation.</li>
+          </ul>
+        </div>
+
+        <figure class="chart-figure">
+          <svg class="chart-svg" viewBox="0 0 680 175" role="img" aria-labelledby="chart2-title chart2-desc">
+            <title id="chart2-title">Serious or critical automated failure rates by overlay widget presence and posted PDF status</title>
+            <desc id="chart2-desc">Horizontal bar chart comparing key risk rates: sites with an overlay widget failing serious or critical checks 92.3%, sites without an overlay failing serious or critical checks 83.2%, municipalities with at least one untagged PDF 64.2%, and inspected PDFs completely untagged 47.5%.</desc>
+            <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Arial, sans-serif" font-size="13" fill="#1a202c">
+              <text x="10" y="28" font-weight="600">Sites WITH overlay (serious/crit)</text>
+              <rect x="245" y="13" width="350" height="20" fill="#f1efe9" stroke="#d6d3cb"/>
+              <rect x="245" y="13" width="323" height="20" fill="#7c5812"/>
+              <text x="605" y="28" font-weight="700" fill="#14213d">92.3%</text>
+
+              <text x="10" y="66" font-weight="600">Sites WITHOUT overlay (serious/crit)</text>
+              <rect x="245" y="51" width="350" height="20" fill="#f1efe9" stroke="#d6d3cb"/>
+              <rect x="245" y="51" width="291" height="20" fill="#14213d"/>
+              <text x="605" y="66" font-weight="700" fill="#14213d">83.2%</text>
+
+              <text x="10" y="104" font-weight="600">Cities with &ge;1 untagged PDF</text>
+              <rect x="245" y="89" width="350" height="20" fill="#f1efe9" stroke="#d6d3cb"/>
+              <rect x="245" y="89" width="225" height="20" fill="#1b2a4a"/>
+              <text x="605" y="104" font-weight="700" fill="#14213d">64.2%</text>
+
+              <text x="10" y="142" font-weight="600">All inspected PDFs untagged</text>
+              <rect x="245" y="127" width="350" height="20" fill="#f1efe9" stroke="#d6d3cb"/>
+              <rect x="245" y="127" width="166" height="20" fill="#263a63"/>
+              <text x="605" y="142" font-weight="700" fill="#14213d">47.5%</text>
+            </g>
+          </svg>
+          <figcaption>Figure 2: Serious/critical automated failure rates by overlay presence (N = 3,644 sites) and posted PDF tagging gaps (1,434 municipalities, 3,283 inspected PDFs).</figcaption>
+        </figure>
+
+        <p class="prose">This is observational data (older or more complex municipal sites may be more likely to install a widget in the first place), so it does not prove overlays cause failures. What it does show clearly is that paying for an overlay script does not clear underlying WCAG 2.1 AA code and PDF defects.</p>
+
+        <h3 style="margin-top: 2rem;">5. About half of scanned sites lack an accessibility statement link</h3>
+        <p class="prose">Only <strong>49.5%</strong> (1,803 of 3,644 sites) had a detectable accessibility statement link on the sampled pages. Publishing a plain-English accessibility statement with a working phone number and email address for accommodation requests does not replace fixing your code, but it gives residents a clear way to get help when a page or document blocks them.</p>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="wrap prose">
+        <h2>What Clerks and IT Directors Should Do Next</h2>
+        <ol>
+          <li><strong>Fix shared template errors first.</strong> Ask your web vendor to clear header/footer color contrast, icon-only links, iframe titles, and broken ARIA attributes across your global template before chasing individual pages.</li>
+          <li><strong>Stop scanning paper agendas as flat images.</strong> Export council agendas and notices directly from Word or Google Docs with real headings and selectable text, and set a simple rule for staff posting new PDFs.</li>
+          <li><strong>Do not rely on an overlay widget as your compliance plan.</strong> Put your budget toward fixing the actual site code and active PDFs.</li>
+          <li><strong>Get a human keyboard and PDF baseline.</strong> Automated scores alone miss too much. A short, human-reviewed readiness snapshot gives you a dated, top-10 fix list you can hand to your vendor well before April 2027 or April 2028.</li>
+        </ol>
+        <p><strong>Want a baseline for your own website?</strong> See our <a href="/sample/">sample report</a> or <a href="/#request">request a Human-Reviewed Readiness Snapshot</a> ($295 under 50,000 people; $495 for 50,000+). Delivered within 48 hours of a confirmed order; pay by Net-30 invoice or PO, or by card or municipal P-Card.</p>
+        <div class="note-box">
+          <p class="fine"><strong>Legal and scope notice:</strong> Thryve Systems LLC (d/b/a Civic Web Access) is an independent private company in Richmond, Virginia. We are not part of the U.S. Department of Justice or any government agency, and we are not a law firm. This report summarizes automated test data for informational purposes only and is not legal advice.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <p><strong>Thryve Systems LLC</strong>, d/b/a Civic Web Access<br>
+          A Virginia limited liability company<br>
+          8401 Mayland Dr Ste A, Richmond, VA 23294<br>
+          <a href="mailto:team@civicwebaccess.com">team@civicwebaccess.com</a></p>
+        </div>
+        <div>
+          <p>We are an independent company in Richmond, Virginia. We are not part of the U.S. Department of Justice or any government agency. We are not a law firm, and nothing on this site or in our reports is legal advice. No report from us is a formal audit or a certification that a website meets the ADA Title II rule.</p>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="/privacy/">Privacy</a>
+        <a href="/procurement/">Procurement &amp; PO</a>
+        <a href="/sample/">Sample report</a>
+        <a href="/report/">National report</a>
+        <a href="/guides/">Municipal guides</a>
+        <a href="/optout/">Stop emails from us</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

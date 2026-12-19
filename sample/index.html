@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sample Accessibility Report | Civic Web Access</title>
+  <meta name="description" content="See how Civic Web Access structures a municipal accessibility report so a clerk or IT manager can hand it straight to a web vendor.">
+  <link rel="canonical" href="https://civicwebaccess.com/sample/">
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand-lockup" href="/">
+        <span class="brand-name">Civic Web Access</span>
+        <span class="brand-sub">Thryve Systems LLC &middot; Richmond, Virginia</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/#services">Services</a>
+        <a href="/sample/" aria-current="page">Sample report</a>
+        <a href="/report/">National report</a>
+        <a href="/guides/">Guides</a>
+        <a href="/procurement/">Procurement</a>
+        <a class="nav-cta" href="/#request">Request a review</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero">
+      <div class="wrap">
+        <p class="eyebrow">Illustrative Redacted Deliverable</p>
+        <h1>Sample report: what you actually receive</h1>
+        <p class="lede">&ldquo;Town of Example, VA&rdquo; below is fictional, and the counts are illustrative. We put this page up so your clerk, IT director, or finance officer can see the format and plain-English wording before issuing a PO.</p>
+        <div class="cta-row">
+          <a class="btn" href="/sample/civic-web-access-sample-snapshot.pdf">Download Sample Readiness Snapshot (PDF, 2 pages)</a>
+          <a class="btn btn-secondary" href="/#request">Request a review for your site</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap prose">
+        <div class="callout">
+          <p><strong>Illustrative sample only.</strong> Your report uses live findings from your own public pages and posted PDFs.</p>
+        </div>
+
+        <h2>How to read a Civic Web Access report</h2>
+        <p>Every report is organized for the person who has to coordinate the fix, not just the developer who writes the code. We group findings by what breaks for a resident, list the exact page URLs and HTML elements involved, and rank the top 10 fixes so your web vendor can estimate and close them out in order.</p>
+
+        <h3>What automated checks catch vs. what human review catches</h3>
+        <ul>
+          <li><strong>Automated checks</strong> (included in the $19 scan and as the baseline of the Readiness Snapshot) reliably flag missing image alt text, low text contrast, unlabeled icon links, missing iframe titles, broken ARIA attributes, and PDFs that lack tags or selectable text.</li>
+          <li><strong>Human review</strong> (included in the $295 / $495 Readiness Snapshot) catches the problems automated scanners miss: whether a resident can tab through your menus, search bar, agenda downloads, and utility payment forms using only a keyboard; whether screen-reader focus order makes sense; whether form error messages are announced; and whether posted PDFs read in the right order.</li>
+        </ul>
+        <p>When you forward the Readiness Snapshot to your web vendor (CivicPlus, Revize, Granicus, WordPress, Drupal, or a regional agency), they get a dated checklist they can work through item by item.</p>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="wrap">
+        <p class="eyebrow">Sample Deliverable Preview</p>
+        <h2>Human-Reviewed Readiness Snapshot: Town of Example, VA</h2>
+        <p class="section-intro">Domain reviewed: <code>https://www.example.gov</code> &middot; Population tier: Under 50,000 (DOJ Title II date: April 26, 2028) &middot; Standard: WCAG 2.1 Level AA</p>
+
+        <div class="grid-4" style="margin-bottom: 1.75rem;">
+          <div class="stat-card">
+            <div class="stat-num">4 Pages</div>
+            <div class="stat-label">Key public pages reviewed</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">37 Elements</div>
+            <div class="stat-label">Automated WCAG 2.1 AA findings</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">4 Manual</div>
+            <div class="stat-label">Keyboard &amp; screen-reader blockers</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">2 of 3 PDFs</div>
+            <div class="stat-label">Untagged or image-only scans</div>
+          </div>
+        </div>
+
+        <h3>1. Automated Baseline vs. Manual Spot-Check</h3>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="Sample automated baseline versus manual spot-check findings">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Page Reviewed</th>
+                <th scope="col">Automated axe-core Findings</th>
+                <th scope="col" class="num">Lighthouse</th>
+                <th scope="col">Manual Keyboard &amp; Screen-Reader Finding</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Home (<code>/</code>)</td>
+                <td>14 elements (contrast, 3 icon-only links)</td>
+                <td class="num">91</td>
+                <td>Top navigation dropdown traps keyboard focus; Escape key does not close menu.</td>
+              </tr>
+              <tr>
+                <td>Agendas &amp; Minutes (<code>/meetings/</code>)</td>
+                <td>9 elements (duplicate &ldquo;Agenda&rdquo; links, untitled calendar iframe)</td>
+                <td class="num">88</td>
+                <td>Six consecutive links all read &ldquo;Download&rdquo; without meeting dates.</td>
+              </tr>
+              <tr>
+                <td>Utility Billing (<code>/utilities/</code>)</td>
+                <td>8 elements (missing form labels, low-contrast error text)</td>
+                <td class="num">86</td>
+                <td>Account-number validation error is not announced to screen readers.</td>
+              </tr>
+              <tr>
+                <td>Contact &amp; Directory (<code>/contact/</code>)</td>
+                <td>6 elements (missing alt text on facility map, ARIA mismatch)</td>
+                <td class="num">93</td>
+                <td>Skip-to-content link is hidden on keyboard focus.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>2. Sample Review of Posted PDFs &amp; Council Agendas</h3>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="Sample posted PDF accessibility review">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Sampled Document (Redacted)</th>
+                <th scope="col">Tagged PDF</th>
+                <th scope="col">Selectable Text</th>
+                <th scope="col">Title &amp; Language</th>
+                <th scope="col">Recommended Action</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Regular Council Agenda Packet (18 pp.)</td>
+                <td>No</td>
+                <td>No (Image scan)</td>
+                <td>Missing</td>
+                <td><span class="sev-crit">High priority:</span> Export directly from Word with headings; OCR and tag scanned exhibits.</td>
+              </tr>
+              <tr>
+                <td>Planning Commission Minutes (6 pp.)</td>
+                <td>No</td>
+                <td>Yes</td>
+                <td>Filename only</td>
+                <td><span class="sev-ser">Medium priority:</span> Re-export with document structure tags and descriptive title.</td>
+              </tr>
+              <tr>
+                <td>Water Service Application Form (2 pp.)</td>
+                <td>Yes</td>
+                <td>Yes</td>
+                <td>Present</td>
+                <td><span class="sev-mod">Review:</span> Form fields present; add explicit tab order and accessible tooltips.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>3. Top-10 Prioritized Fix List (Vendor Handoff)</h3>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="Sample top-10 prioritized WCAG 2.1 AA remediation plan">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">#</th>
+                <th scope="col">Priority</th>
+                <th scope="col">Issue &amp; WCAG 2.1 AA Criterion</th>
+                <th scope="col">Where Found</th>
+                <th scope="col">Plain-English Fix for Web Vendor</th>
+                <th scope="col">Target</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td><span class="sev-crit">Critical</span></td>
+                <td><strong>Keyboard trap in top navigation</strong><br>WCAG 2.1.2 (No Keyboard Trap)</td>
+                <td>Global header</td>
+                <td>Allow <code>Tab</code> to move past submenus and <code>Escape</code> to close dropdowns; return focus to trigger button.</td>
+                <td>30 days</td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td><span class="sev-crit">Critical</span></td>
+                <td><strong>Scanned image-only council agenda PDF</strong><br>WCAG 1.1.1 / 1.3.1</td>
+                <td><code>/meetings/</code></td>
+                <td>Stop printing and scanning agendas; export from Word via Save As PDF with structure tags enabled.</td>
+                <td>30 days</td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td><span class="sev-crit">Critical</span></td>
+                <td><strong>Unlabeled utility account field &amp; silent errors</strong><br>WCAG 3.3.1 / 3.3.2 / 4.1.2</td>
+                <td><code>/utilities/</code></td>
+                <td>Bind visible <code>&lt;label for&gt;</code> to every input and announce validation errors with <code>role="alert"</code>.</td>
+                <td>30 days</td>
+              </tr>
+              <tr>
+                <td>4</td>
+                <td><span class="sev-ser">Serious</span></td>
+                <td><strong>Icon-only social &amp; search links lack names</strong><br>WCAG 2.4.4 / 4.1.2</td>
+                <td>Global header &amp; footer</td>
+                <td>Add concise <code>aria-label</code> or visually hidden text on every icon link.</td>
+                <td>45 days</td>
+              </tr>
+              <tr>
+                <td>5</td>
+                <td><span class="sev-ser">Serious</span></td>
+                <td><strong>Low text contrast on alert bar &amp; buttons</strong><br>WCAG 1.4.3 (Contrast Minimum)</td>
+                <td>Global CSS</td>
+                <td>Darken button and banner text tokens to meet at least 4.5:1 contrast for normal text.</td>
+                <td>45 days</td>
+              </tr>
+              <tr>
+                <td>6</td>
+                <td><span class="sev-ser">Serious</span></td>
+                <td><strong>Untitled embedded calendar &amp; GIS map iframes</strong><br>WCAG 4.1.2 (Name, Role, Value)</td>
+                <td><code>/meetings/</code>, <code>/contact/</code></td>
+                <td>Add descriptive <code>title</code> attributes (for example, <code>title="Town Council Calendar"</code>) to every iframe.</td>
+                <td>45 days</td>
+              </tr>
+              <tr>
+                <td>7</td>
+                <td><span class="sev-ser">Serious</span></td>
+                <td><strong>Generic &ldquo;Download&rdquo; PDF links</strong><br>WCAG 2.4.4 (Link Purpose)</td>
+                <td><code>/meetings/</code></td>
+                <td>Rename link text to include meeting date and document type, e.g., &ldquo;Dec 9 Council Agenda (PDF)&rdquo;.</td>
+                <td>60 days</td>
+              </tr>
+              <tr>
+                <td>8</td>
+                <td><span class="sev-ser">Serious</span></td>
+                <td><strong>Missing alt text on facility map &amp; town seal</strong><br>WCAG 1.1.1 (Non-text Content)</td>
+                <td><code>/contact/</code>, Home</td>
+                <td>Add concise alt text for informational graphics; use empty <code>alt=""</code> on decorative dividers.</td>
+                <td>60 days</td>
+              </tr>
+              <tr>
+                <td>9</td>
+                <td><span class="sev-mod">Moderate</span></td>
+                <td><strong>Skip-to-content link invisible on focus</strong><br>WCAG 2.4.1 (Bypass Blocks)</td>
+                <td>Global header</td>
+                <td>Ensure the skip link becomes clearly visible with a high-contrast focus ring when tabbed to.</td>
+                <td>60 days</td>
+              </tr>
+              <tr>
+                <td>10</td>
+                <td><span class="sev-mod">Moderate</span></td>
+                <td><strong>No accessibility statement or help contact</strong><br>Resident accommodation practice</td>
+                <td>Global footer</td>
+                <td>Publish a plain-English Accessibility page with a working phone number and email for document requests.</td>
+                <td>60 days</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="note-box prose">
+          <p><strong>Scope disclaimer:</strong> Neither an automated scan report nor a human-reviewed readiness snapshot is a formal audit, legal advice, or a certification of ADA Title II compliance.</p>
+        </div>
+
+        <div class="cta-row">
+          <a class="btn" href="/#request">Request a review for your site</a>
+          <a class="btn btn-secondary" href="/sample/civic-web-access-sample-snapshot.pdf">Download Sample PDF</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <p><strong>Thryve Systems LLC</strong>, d/b/a Civic Web Access<br>
+          A Virginia limited liability company<br>
+          8401 Mayland Dr Ste A, Richmond, VA 23294<br>
+          <a href="mailto:team@civicwebaccess.com">team@civicwebaccess.com</a></p>
+        </div>
+        <div>
+          <p>We are an independent company in Richmond, Virginia. We are not part of the U.S. Department of Justice or any government agency. We are not a law firm, and nothing on this site or in our reports is legal advice. No report from us is a formal audit or a certification that a website meets the ADA Title II rule.</p>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="/privacy/">Privacy</a>
+        <a href="/procurement/">Procurement &amp; PO</a>
+        <a href="/sample/">Sample report</a>
+        <a href="/report/">National report</a>
+        <a href="/guides/">Municipal guides</a>
+        <a href="/optout/">Stop emails from us</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

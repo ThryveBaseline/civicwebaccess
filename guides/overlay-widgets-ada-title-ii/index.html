@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Why Accessibility Overlay Widgets Don't Protect Cities | Civic Web Access</title>
+  <meta name="description" content="What the FTC's $1M accessiBe order and our municipal scan data show about accessibility overlay widgets ahead of the ADA Title II deadlines.">
+  <link rel="canonical" href="https://civicwebaccess.com/guides/overlay-widgets-ada-title-ii/">
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand-lockup" href="/">
+        <span class="brand-name">Civic Web Access</span>
+        <span class="brand-sub">Thryve Systems LLC &middot; Richmond, Virginia</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/#services">Services</a>
+        <a href="/sample/">Sample report</a>
+        <a href="/report/">National report</a>
+        <a href="/guides/" aria-current="page">Guides</a>
+        <a href="/procurement/">Procurement</a>
+        <a class="nav-cta" href="/#request">Request a review</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero">
+      <div class="wrap">
+        <p class="breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/guides/">Guides</a> &rsaquo; Overlay widgets</p>
+        <h1>Why accessibility overlay widgets don&rsquo;t protect cities under ADA Title II</h1>
+        <p class="lede">What the FTC&rsquo;s $1M accessiBe order and our live municipal scan data show about one-line JavaScript accessibility widgets ahead of the April 26, 2027 and April 26, 2028 deadlines.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap prose">
+        <p>A city clerk or IT director facing the April 26, 2027 or April 26, 2028 ADA Title II web deadline will hear the same sales pitch from dozens of vendors: paste one line of JavaScript into your site header, add a floating wheelchair icon in the corner, and your website is &ldquo;covered.&rdquo;</p>
+        <p>That pitch does not hold up in federal enforcement or in real browser testing.</p>
+
+        <h2>What the FTC did to accessiBe</h2>
+        <p>In January 2025, the Federal Trade Commission brought a complaint against <strong>accessiBe Inc. and accessiBe Ltd.</strong> (Docket No. C-4817), alleging that despite accessiBe&rsquo;s marketing claims, its AI-powered plug-in (<code>accessWidget</code>) failed to consistently make websites compliant with WCAG and that those claims were false, misleading, or unsubstantiated.</p>
+        <p>Under the FTC&rsquo;s final consent order, accessiBe was ordered to pay <strong>$1 million</strong> for customer refunds and barred from claiming its automated products make websites WCAG-compliant unless it has competent and reliable evidence to back that up. On December 17, 2026, the FTC opened the refund claims process for businesses that bought <code>accessWidget</code> licenses.</p>
+        <p>That order did not ban overlay tools from existing, and some residents appreciate basic font-size or contrast toggles. What it made clear is that an automated overlay script cannot be sold as a shortcut to WCAG 2.1 Level AA compliance.</p>
+
+        <h2>What we found on real municipal websites</h2>
+        <p>We did not take anyone&rsquo;s word for it. We tested live U.S. city and county <code>.gov</code> websites in a real Chrome browser using open-source axe-core (WCAG 2.1 Level A and AA rules).</p>
+        <ul>
+          <li><strong>In our 244-city Wave 1 scan of cities and counties with 50,000+ residents</strong>, 92 websites had a third-party accessibility overlay widget installed (60 AudioEye, 31 UserWay, and 1 EqualWeb). <strong>87 of those 92 overlay sites (94.6%)</strong> still failed serious or critical automated axe-core checks.</li>
+          <li>Across our broader national scan dataset (<a href="/report/">3,644 completed municipal scans as of December 18, 2026</a>), <strong>24.1%</strong> of sites (878) ran an overlay widget, and <strong>92.3%</strong> (810 of 878) of those sites still had serious or critical automated violations &mdash; higher than the <strong>83.2%</strong> rate among sites without an overlay.</li>
+        </ul>
+        <p>Again, that is observational data (older or more complex municipal sites may be more likely to install a widget), not proof that overlays cause failures. What it proves is simpler: paying for an overlay does not remove underlying WCAG 2.1 AA defects from your site.</p>
+
+        <h2>Why a widget cannot fix what actually breaks</h2>
+        <p>Even if an overlay script patches a few surface styles after a page loads, four core municipal problems sit outside its reach:</p>
+        <ol>
+          <li><strong>Posted PDFs.</strong> Overlay scripts run on HTML pages. They do not tag your council agendas, meeting minutes, zoning maps, or scanned paper forms.</li>
+          <li><strong>Keyboard traps and broken menus.</strong> If your CMS dropdown menu or mobile drawer cannot be opened and closed cleanly with the Tab and Escape keys, a floating toolbar will not repair the underlying navigation code.</li>
+          <li><strong>Third-party portals.</strong> Utility billing, property tax lookup, permit portals, and agenda viewers often live on separate vendor subdomains or inside untitled iframes where your main site&rsquo;s widget never runs.</li>
+          <li><strong>Screen-reader conflicts.</strong> Residents who rely on JAWS, NVDA, or VoiceOver already configure their own assistive technology. Extra JavaScript overlays frequently interfere with native screen-reader shortcuts instead of helping.</li>
+        </ol>
+
+        <h2>What to spend that budget on instead</h2>
+        <p>Before renewing an annual overlay subscription, put a small slice of that budget into fixing the actual website:</p>
+        <ul>
+          <li>Have your web vendor fix recurring template defects (color contrast, unlabeled icon links, missing iframe titles, broken ARIA attributes) once in your shared header and footer.</li>
+          <li>Switch staff workflows so new council agendas and notices are exported as tagged, text-searchable PDFs instead of flat copier scans.</li>
+          <li>Run a plain-English, human-reviewed baseline on your key public pages so you have a ranked, dated fix list.</li>
+        </ul>
+
+        <div class="note-box">
+          <p><strong>Need a real baseline without the widget pitch?</strong> See our <a href="/sample/">sample report</a> or <a href="/#request">request a Human-Reviewed Readiness Snapshot</a> ($295 under 50,000 people; $495 for 50,000+). Delivered within 48 hours of a confirmed order; pay by Net-30 invoice or PO, or by card or municipal P-Card.</p>
+          <p class="fine">Note: Thryve Systems LLC (d/b/a Civic Web Access) is an independent company in Richmond, Virginia, not a government agency or law firm. Nothing in this guide is legal advice.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <p><strong>Thryve Systems LLC</strong>, d/b/a Civic Web Access<br>
+          A Virginia limited liability company<br>
+          8401 Mayland Dr Ste A, Richmond, VA 23294<br>
+          <a href="mailto:team@civicwebaccess.com">team@civicwebaccess.com</a></p>
+        </div>
+        <div>
+          <p>We are an independent company in Richmond, Virginia. We are not part of the U.S. Department of Justice or any government agency. We are not a law firm, and nothing on this site or in our reports is legal advice. No report from us is a formal audit or a certification that a website meets the ADA Title II rule.</p>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="/privacy/">Privacy</a>
+        <a href="/procurement/">Procurement &amp; PO</a>
+        <a href="/sample/">Sample report</a>
+        <a href="/report/">National report</a>
+        <a href="/guides/">Municipal guides</a>
+        <a href="/optout/">Stop emails from us</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

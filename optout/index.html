@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stop emails from us | Civic Web Access</title>
+  <meta name="description" content="Ask Thryve Systems LLC to stop emailing you.">
+  <meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://civicwebaccess.com/optout/">
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand-lockup" href="/">
+        <span class="brand-name">Civic Web Access</span>
+        <span class="brand-sub">Thryve Systems LLC &middot; Richmond, Virginia</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/#services">Services</a>
+        <a href="/sample/">Sample report</a>
+        <a href="/report/">National report</a>
+        <a href="/guides/">Guides</a>
+        <a href="/procurement/">Procurement</a>
+        <a class="nav-cta" href="/#request">Request a review</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero">
+      <div class="wrap">
+        <h1>Stop emails from us</h1>
+        <p class="lede">Tell us the address (or the whole office) that should not hear from us again. We add it to our do-not-contact list and stop right away.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <form name="optout" method="POST" action="https://civicwebaccess.netlify.app/optout-done/" data-netlify="true" netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="optout">
+          <p class="hp"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+          <fieldset>
+            <legend>Do not contact me</legend>
+            <div class="field">
+              <label for="o-mail">Email address</label>
+              <input id="o-mail" name="email" type="email" required autocomplete="email">
+            </div>
+            <div class="field">
+              <label for="o-ent">City, town, or county (optional)</label>
+              <input id="o-ent" name="entity" type="text">
+            </div>
+            <div class="field">
+              <label class="check"><input type="checkbox" name="scope" value="whole office" checked> Also do not contact anyone else at this office or website domain</label>
+            </div>
+            <button class="btn" type="submit">Stop emails</button>
+          </fieldset>
+        </form>
+        <p style="margin-top: 1.25rem;" class="prose">You can also reply &ldquo;STOP&rdquo; or &ldquo;unsubscribe&rdquo; to any email from us, or write to <a href="mailto:team@civicwebaccess.com">team@civicwebaccess.com</a>.</p>
+      </div>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <p><strong>Thryve Systems LLC</strong>, d/b/a Civic Web Access<br>
+          A Virginia limited liability company<br>
+          8401 Mayland Dr Ste A, Richmond, VA 23294<br>
+          <a href="mailto:team@civicwebaccess.com">team@civicwebaccess.com</a></p>
+        </div>
+        <div>
+          <p>We are an independent company in Richmond, Virginia. We are not part of the U.S. Department of Justice or any government agency. We are not a law firm, and nothing on this site or in our reports is legal advice. No report from us is a formal audit or a certification that a website meets the ADA Title II rule.</p>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="/privacy/">Privacy</a>
+        <a href="/procurement/">Procurement &amp; PO</a>
+        <a href="/sample/">Sample report</a>
+        <a href="/report/">National report</a>
+        <a href="/guides/">Municipal guides</a>
+        <a href="/optout/">Stop emails from us</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
